@@ -16,7 +16,11 @@ This project is aligned with the Nepali curriculum for the subject "Website Desi
    ```bash
    cd blog
    ```
-3. Open the `index.html` file in your web browser to view the website.
+3. Start a small local server (posts are loaded with fetch, which browsers block for files opened directly):
+   ```bash
+   python3 -m http.server 8000
+   ```
+4. Open http://localhost:8000 in your web browser to view the website.
 
 ## Features
 - Responsive design

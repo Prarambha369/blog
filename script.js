@@ -15,7 +15,8 @@ document.getElementById('dark-mode-toggle').addEventListener('click', () => {
 document.querySelectorAll('.post-box').forEach(box => {
   box.addEventListener('click', () => {
     const file = box.getAttribute('data-file');
-    window.open(file, '_blank');
+    // Markdown posts open in the reader page; other pages open as they are.
+    window.open(file.endsWith('.md') ? `post.html?file=${encodeURIComponent(file)}` : file, '_blank');
   });
 });
 
